@@ -61,7 +61,7 @@ Dockerfile added for testing of local build...
 To build the image see the `Makefile` for all available commands.
 
 ```shell
-make build74
+make build83
 ```
 
 To run a composer install use;
@@ -78,12 +78,6 @@ To run them.
 
 Run composer install first as above.
 
-
-```shell
-make tests-php7
-```
-
-On a PHP 8 image (e.g. `make build83`), use the PHPUnit 10/11 configuration:
 
 ```shell
 make tests-php8
@@ -104,20 +98,14 @@ https://github.com/PHPCompatibility/PHPCompatibility
 
 Run composer install first as above.
 
-#### Project Files PHP 7.4
+#### Project Files PHP 7.4 - 8.3
 
 ```shell
-make phpcompat-74-src
+make phpcompat-83-src
 ```
 
 #### Vendor Files PHP 7.4
 
 ```shell
 make phpcompat-74-vendor
-```
-
-#### Project Files PHP 7.4 - 8.3
-
-```shell
-make phpcompat-83-src
 ```
