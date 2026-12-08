@@ -3,7 +3,7 @@ echo "Running pre commit checks..."
 
 IMAGE_NAME=smithsfjs-php-cli
 
-make build74
+make build83
 
 make composer-install
 
@@ -111,7 +111,7 @@ fi
 
 echo "Running phpunit..."
 echo
-make tests-php7
+make tests-php8
 
 if [ $? != 0 ]
 then
@@ -121,9 +121,9 @@ then
     exit 1
 fi
 
-echo "Running PHP74 Compatibility..."
+echo "Running PHP 7.4–8.3 Compatibility..."
 echo
-make phpcompat-74-src
+make phpcompat-83-src
 
 if [ $? != 0 ]
 then

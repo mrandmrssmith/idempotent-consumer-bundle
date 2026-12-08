@@ -3,6 +3,15 @@
 This is core bundle for idempotent consumer. It provides basic functionality 
 to make your consumer idempotent.
 
+## Requirements
+
+| PHP          | Symfony                      |
+|--------------|------------------------------|
+| 7.4, 8.0–8.3 | 3.4, 4.4, 5.4, 6.4, 7.4      |
+
+Tested in CI with: PHP 7.4 + Symfony 3.4 (lowest), PHP 7.4 + Symfony 5.4,
+PHP 8.1 + Symfony 6.4 and PHP 8.3 + Symfony 7.4.
+
 ## Installation
 
 Add this package to your project
@@ -52,7 +61,7 @@ Dockerfile added for testing of local build...
 To build the image see the `Makefile` for all available commands.
 
 ```shell
-make build74
+make build83
 ```
 
 To run a composer install use;
@@ -71,7 +80,16 @@ Run composer install first as above.
 
 
 ```shell
-make tests-php7
+make tests-php8
+```
+
+### Security advisories
+
+`roave/security-advisories` is not used, as it cannot be installed on PHP 7.4.
+Check dependencies for known vulnerabilities with Composer 2.4+ instead:
+
+```shell
+composer audit
 ```
 
 ### PHP Compatibility Testing
@@ -80,10 +98,10 @@ https://github.com/PHPCompatibility/PHPCompatibility
 
 Run composer install first as above.
 
-#### Project Files PHP 7.4
+#### Project Files PHP 7.4 - 8.3
 
 ```shell
-make phpcompat-74-src
+make phpcompat-83-src
 ```
 
 #### Vendor Files PHP 7.4
